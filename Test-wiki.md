@@ -8,5 +8,5 @@ created by [Anders G. Finstad](http://www.ntnu.edu/employees/anders.finstad)
 
 `functions() lskjflnla`
 
-![test char](https://github.com/unicorn.png).
+![test char](https://github.com/andersfi/R_test_archive/blob/master/AC.JPG).
 ***
